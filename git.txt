@@ -1,0 +1,12 @@
+sudo apt update
+sudo apt install git
+git config --global user.name "hooman1379"
+git config --global user.email "rasoulzadehhooman@gmail.com"
+ls -al ~/.ssh
+(if nothing with id , lets generate one):
+ssh-keygen -t ed25519 -C "rasoulzadehhooman@gmail.com"
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+(copy this and paste in to setting of GitHub in ssh and GPG keys_ new one)
+ssh -T git@github.com

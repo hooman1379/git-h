@@ -1,0 +1,11 @@
+sudo apt update
+sudo apt install openssh-server
+sudo systemctl enable ssh
+sudo systemctl start ssh
+ip addr show
+ifconfig
+ssh username@192.168.42.1
+  sudo ufw allow ssh
+  sudo ufw reload
+
+ping 192.168.73.23
