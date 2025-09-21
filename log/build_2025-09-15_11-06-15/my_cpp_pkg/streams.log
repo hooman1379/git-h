@@ -1,0 +1,52 @@
+[0.065s] Invoking command in '/home/user/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/ros2_ws/src/my_cpp_pkg -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/my_cpp_pkg
+[0.623s] -- The C compiler identification is GNU 13.3.0
+[0.933s] -- The CXX compiler identification is GNU 13.3.0
+[1.033s] -- Detecting C compiler ABI info
+[1.540s] -- Detecting C compiler ABI info - done
+[1.574s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.576s] -- Detecting C compile features
+[1.577s] -- Detecting C compile features - done
+[1.635s] -- Detecting CXX compiler ABI info
+[2.169s] -- Detecting CXX compiler ABI info - done
+[2.192s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.193s] -- Detecting CXX compile features
+[2.194s] -- Detecting CXX compile features - done
+[2.255s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.929s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.545s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.843s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.975s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.127s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.275s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.846s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.881s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[5.461s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[5.562s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[5.669s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.188s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[6.687s] -- Added test 'lint_cmake' to check CMake code style
+[6.696s] -- Added test 'xmllint' to check XML markup files
+[6.707s] -- Configuring done (6.5s)
+[6.733s] -- Generating done (0.0s)
+[6.743s] -- Build files have been written to: /home/user/ros2_ws/build/my_cpp_pkg
+[6.784s] Invoked command in '/home/user/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/ros2_ws/src/my_cpp_pkg -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/my_cpp_pkg
+[6.789s] Invoking command in '/home/user/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[7.039s] Invoked command in '/home/user/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[7.093s] Invoking command in '/home/user/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/ros2_ws/build/my_cpp_pkg
+[7.143s] -- Install configuration: ""
+[7.144s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[7.145s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[7.146s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[7.147s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[7.148s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[7.151s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[7.151s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[7.152s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[7.152s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[7.153s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[7.153s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[7.154s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[7.154s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[7.155s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[7.155s] -- Installing: /home/user/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[7.167s] Invoked command in '/home/user/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/ros2_ws/build/my_cpp_pkg
